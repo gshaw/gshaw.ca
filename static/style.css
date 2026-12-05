@@ -489,36 +489,67 @@ pre > code {
   white-space: nowrap;
 }
 
-.ss-flow {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem 0;
-  padding: 0;
-  margin: 0 0 1.25rem;
-}
-
-.ss-flow li {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.2rem;
-  list-style: none;
-  margin: 0;
-  position: relative;
-  padding-right: 1.75rem;
-}
-
-.ss-flow li:not(:last-child)::after {
-  content: "→";
-  position: absolute;
-  right: 0.5rem;
-  top: 0;
-  color: var(--muted-color);
-}
-
-.ss-flow small {
-  color: var(--muted-color);
+.ss-map {
+  display: grid;
+  grid-template-columns: 8.5rem repeat(8, 1fr);
+  align-items: center;
+  margin: 0 0 1.5rem;
   font-size: 0.8rem;
+}
+
+.ss-map .h {
+  align-self: end;
+  padding-bottom: 0.4rem;
+  color: var(--muted-color);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.ss-map code {
+  justify-self: start;
+  font-size: 0.8rem;
+}
+
+.ss-map .c {
+  position: relative;
+  height: 1.9rem;
+}
+
+.ss-map .l::before,
+.ss-map .r::after {
+  content: "";
+  position: absolute;
+  top: calc(50% - 1px);
+  border-top: 2px solid var(--primary);
+}
+
+.ss-map .l::before {
+  left: 0;
+  right: 50%;
+}
+
+.ss-map .r::after {
+  left: 50%;
+  right: 0;
+}
+
+.ss-map .d {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--primary);
+  transform: translate(-50%, -50%);
+}
+
+.ss-map .e .d {
+  width: 0.95rem;
+  height: 0.95rem;
+  border: 3px solid var(--primary);
+  background: var(--background-color);
 }
 
 .ss-cmds {
@@ -552,6 +583,17 @@ pre > code {
 }
 
 @media (max-width: 576px) {
+  .ss-map {
+    grid-template-columns: 6.5rem repeat(8, 1fr);
+  }
+
+  .ss-map .h {
+    justify-self: center;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-align: left;
+  }
+
   .ss-cmds {
     grid-template-columns: 1fr;
     gap: 0;

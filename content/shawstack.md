@@ -14,26 +14,25 @@ hide_footer: true
   <h2>Agent skills, from issue to production</h2>
 </hgroup>
 
-<ol class="ss-flow">
-  <li><code>issue</code><small>file it</small></li>
-  <li><code>spec</code><small>plan it</small></li>
-  <li><code>pr</code><small>build it, Sol reviews</small></li>
-  <li><code>try</code><small>click through it</small></li>
-  <li><code>ship</code><small>merge and release</small></li>
-</ol>
+<div class="ss-map" role="img" aria-label="Steps each to command runs: to spec runs issue, spec, spec review. to try runs PR, PR review, try. to merge runs PR, PR review, merge. to ship adds release. to spec try and to spec ship run to spec first.">
+  <span></span><span class="h">issue</span><span class="h">spec</span><span class="h">spec review</span><span class="h">PR</span><span class="h">PR review</span><span class="h">try</span><span class="h">merge</span><span class="h">release</span>
+  <code>to spec</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
+  <code>to try</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span>
+  <code>to merge</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l e"><span class="d"></span></span><span class="c"></span>
+  <code>to ship</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
+  <code>to spec try</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span>
+  <code>to spec ship</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
+</div>
 
 <dl class="ss-cmds">
-  <dt><code>to spec</code></dt><dd>Issue, spec, spec review</dd>
-  <dt><code>to try</code></dt><dd>PR, PR review, try</dd>
-  <dt><code>to merge</code></dt><dd>PR, PR review, merge</dd>
-  <dt><code>to ship</code></dt><dd>PR, PR review, merge, release</dd>
-  <dt><code>to spec ship</code></dt><dd><code>to spec</code>, then <code>to ship</code></dd>
-  <dt><code>to ship 1131</code></dt><dd>From an issue or PR</dd>
+  <dt><code>to ship 1131</code></dt><dd>From issue 1131, built from its spec if it has one</dd>
+  <dt><code>to ship 1140</code></dt><dd>From PR 1140, review skipped if approved</dd>
   <dt><code>to ship: idea</code></dt><dd>From the idea typed here</dd>
+  <dt><code>to spec 1131: note</code></dt><dd>Revise issue 1131's spec</dd>
   <dt><code>to ship quick</code></dt><dd>Skip PR review</dd>
 </dl>
 
-<p class="ss-note"><code>/name</code> in Claude Code, <code>$name</code> in Codex. A repo name goes before the number: <code>vet sarduty 1126</code>. Every skill takes <code>help</code>. Say <code>stop</code> to end a run at its next step.</p>
+<p class="ss-note"><code>to</code> starts from this thread unless given a number or an idea. Sol reviews, or Opus when Sol is out. <code>/name</code> in Claude Code, <code>$name</code> in Codex. A repo name runs it there: <code>to ship sarduty 1131</code>. Every skill takes <code>help</code>. Say <code>stop</code> to end a run at its next step.</p>
 
 ## Plan
 
