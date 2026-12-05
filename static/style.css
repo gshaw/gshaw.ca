@@ -430,3 +430,193 @@ details summary {
 .pm-idea > :last-child {
   margin-bottom: 0;
 }
+
+/* GitHub's code look, light and dark, from github.com's Primer colours. */
+:root {
+  --gh-code-bg: rgba(129, 139, 152, 0.12);
+  --gh-pre-bg: #f6f8fa;
+  --gh-pre-fg: #1f2328;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --gh-code-bg: rgba(101, 108, 118, 0.2);
+    --gh-pre-bg: #151b23;
+    --gh-pre-fg: #f0f6fc;
+  }
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+code {
+  padding: 0.2em 0.4em;
+  font-size: 85%;
+  color: inherit;
+  background: var(--gh-code-bg);
+  border-radius: 6px;
+}
+
+pre {
+  padding: 16px;
+  font-size: 85%;
+  line-height: 1.45;
+  color: var(--gh-pre-fg);
+  background: var(--gh-pre-bg);
+  border-radius: 6px;
+}
+
+pre > code {
+  padding: 0;
+  font-size: 100%;
+  background: none;
+}
+
+.ss h2 {
+  --font-size: 1.1rem;
+  margin: 2rem 0 0.75rem;
+}
+
+.ss hgroup {
+  margin-bottom: 1.5rem;
+}
+
+.ss code {
+  white-space: nowrap;
+}
+
+.ss-map {
+  display: grid;
+  grid-template-columns: 8.5rem repeat(8, 1fr);
+  align-items: center;
+  margin: 0 0 1.5rem;
+  font-size: 0.8rem;
+}
+
+.ss-map .h {
+  align-self: end;
+  padding-bottom: 0.4rem;
+  color: var(--muted-color);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.ss-map code {
+  justify-self: start;
+  font-size: 0.8rem;
+}
+
+.ss-map .h code {
+  padding: 0;
+  white-space: normal;
+  font-size: 0.75rem;
+  color: var(--muted-color);
+  background: none;
+}
+
+.ss-map .g {
+  grid-column: 1 / -1;
+  height: 0.6rem;
+}
+
+.ss-map .c {
+  position: relative;
+  height: 1.9rem;
+}
+
+.ss-map .l::before,
+.ss-map .r::after {
+  content: "";
+  position: absolute;
+  top: calc(50% - 1px);
+  border-top: 2px solid var(--primary);
+}
+
+.ss-map .l::before {
+  left: 0;
+  right: 50%;
+}
+
+.ss-map .r::after {
+  left: 50%;
+  right: 0;
+}
+
+.ss-map .d {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--primary);
+  transform: translate(-50%, -50%);
+}
+
+.ss-map .e .d {
+  width: 0.95rem;
+  height: 0.95rem;
+  border: 3px solid var(--primary);
+  background: var(--background-color);
+}
+
+.ss-cmds {
+  display: grid;
+  grid-template-columns: 12rem 1fr;
+  gap: 0.4rem 1rem;
+  margin: 0;
+  padding: 16px;
+  color: var(--gh-pre-fg);
+  background: var(--gh-pre-bg);
+  border-radius: 6px;
+}
+
+.ss-cmds dt,
+.ss-cmds dd {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.ss-cmds code {
+  padding: 0;
+  font-size: 0.85rem;
+  background: none;
+}
+
+.ss-note {
+  color: var(--muted-color);
+  font-size: 0.875rem;
+  margin: 0.75rem 0 0;
+}
+
+@media (max-width: 576px) {
+  .ss-map {
+    grid-template-columns: 8rem repeat(8, 1fr);
+  }
+
+  .ss-map > code {
+    font-size: 0.7rem;
+  }
+
+  .ss-map .h {
+    justify-self: center;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-align: left;
+  }
+
+  .ss-cmds {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .ss-cmds dd {
+    margin-bottom: 0.5rem;
+  }
+}

@@ -26,3 +26,6 @@ target = "static"
 [[module.mounts]]
 source = "static/recipes"
 target = "assets/recipes"
+
+[markup.highlight]
+codeFences = false # plain <pre>, styled like GitHub in style.css
