@@ -38,7 +38,7 @@ hide_footer: true
   <dt><code>to ship quick</code></dt><dd>Skip PR review</dd>
 </dl>
 
-<p class="ss-note"><code>to</code> starts from this thread unless given a number or an idea. <code>issue</code> or <code>spec</code> goes before any later stop: <code>to issue pr</code>, <code>to spec ship</code>. Sol reviews, or Opus when Sol is out. <code>/name</code> in Claude Code, <code>$name</code> in Codex. A repo name runs it there: <code>to ship sarduty 1131</code>. Every skill takes <code>help</code>. Say <code>stop</code> to end a run at its next step.</p>
+<p class="ss-note"><code>to</code> starts from this thread unless given a number or an idea. <code>issue</code> or <code>spec</code> goes before any later stop: <code>to issue pr</code>, <code>to spec ship</code>. Sol reviews, or Opus when Sol is out. <code>/name</code> in Claude Code, <code>$name</code> in Codex. Without a number, a skill works on this thread's PR. A repo name runs it there: <code>to ship sarduty 1131</code>. Every skill takes <code>help</code>. Say <code>stop</code> to end a run at its next step.</p>
 
 ## Plan
 
@@ -84,9 +84,10 @@ hide_footer: true
   <dt><code>rebase 1126</code></dt><dd>Onto main with its stack, wait for CI</dd>
   <dt><code>merge 1126</code></dt><dd>Squash-merge once vet approves</dd>
   <dt><code>merge 1126 anyway</code></dt><dd>Without vet's approval</dd>
+  <dt><code>deploy</code></dt><dd>Deploy main as it is: web, or TestFlight on iOS</dd>
+  <dt><code>deploy sarduty</code></dt><dd>Another repo's main</dd>
   <dt><code>ship 1126</code></dt><dd><code>merge</code>, then <code>deploy</code></dd>
   <dt><code>ship 1126 anyway</code></dt><dd>Without vet's approval</dd>
-  <dt><code>deploy</code></dt><dd>Deploy main: web, or TestFlight on iOS</dd>
 </dl>
 
 ## Also
@@ -95,9 +96,11 @@ hide_footer: true
   <dt><code>eli5</code></dt><dd>Say that again, plainly</dd>
   <dt><code>max</code></dt><dd>This turn at max effort</dd>
   <dt><code>am</code></dt><dd>Fetch forwarded mail into <code>Inbox/</code></dd>
+  <dt><code>am send</code></dt><dd>Send mail from the agent address</dd>
   <dt><code>gpx-tour</code></dt><dd>Walking-tour GPX from a trip plan</dd>
   <dt><code>sd-chores</code></dt><dd>Chore lines from the day's merged PRs</dd>
   <dt><code>shawstack</code></dt><dd>This page, in the thread</dd>
+  <dt><code>shawstack to</code></dt><dd>One skill's commands</dd>
 </dl>
 
 </div>
