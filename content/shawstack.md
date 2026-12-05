@@ -14,8 +14,8 @@ hide_footer: true
   <h2>Agent skills, from issue to production</h2>
 </hgroup>
 
-<div class="ss-map" role="img" aria-label="Steps each to command runs: to spec runs issue, spec, spec review. to try runs PR, PR review, try. to merge runs PR, PR review, merge. to ship adds release. to spec try and to spec ship run to spec first.">
-  <span></span><span class="h">issue</span><span class="h">spec</span><span class="h">spec review</span><span class="h">PR</span><span class="h">PR review</span><span class="h">try</span><span class="h">merge</span><span class="h">release</span>
+<div class="ss-map" role="img" aria-label="Steps each to command runs: to spec runs issue, spec, spec review. to try runs PR, PR review, try. to merge runs PR, PR review, merge. to ship adds deploy. to spec try and to spec ship run to spec first.">
+  <span></span><span class="h">issue</span><span class="h">spec</span><span class="h">spec review</span><span class="h">PR</span><span class="h">PR review</span><span class="h">try</span><span class="h">merge</span><span class="h">deploy</span>
   <code>to spec</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
   <code>to try</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span>
   <code>to merge</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l e"><span class="d"></span></span><span class="c"></span>
@@ -32,7 +32,7 @@ hide_footer: true
   <dt><code>to ship quick</code></dt><dd>Skip PR review</dd>
 </dl>
 
-<p class="ss-note"><code>to</code> starts from this thread unless given a number or an idea. Sol reviews, or Opus when Sol is out. Release is a deploy on the web, a TestFlight build on iOS. <code>/name</code> in Claude Code, <code>$name</code> in Codex. A repo name runs it there: <code>to ship sarduty 1131</code>. Every skill takes <code>help</code>. Say <code>stop</code> to end a run at its next step.</p>
+<p class="ss-note"><code>to</code> starts from this thread unless given a number or an idea. Sol reviews, or Opus when Sol is out. Deploy is a web deploy, or a TestFlight build on iOS. <code>/name</code> in Claude Code, <code>$name</code> in Codex. A repo name runs it there: <code>to ship sarduty 1131</code>. Every skill takes <code>help</code>. Say <code>stop</code> to end a run at its next step.</p>
 
 ## Plan
 
@@ -80,7 +80,7 @@ hide_footer: true
   <dt><code>merge 1126 anyway</code></dt><dd>Without vet's approval</dd>
   <dt><code>ship 1126</code></dt><dd>Merge, then deploy or TestFlight</dd>
   <dt><code>ship 1126 anyway</code></dt><dd>Without vet's approval</dd>
-  <dt><code>ship main</code></dt><dd>Release main as it is</dd>
+  <dt><code>ship main</code></dt><dd>Deploy main as it is</dd>
 </dl>
 
 ## Also
