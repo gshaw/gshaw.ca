@@ -518,6 +518,11 @@ pre > code {
   background: none;
 }
 
+.ss-map .g {
+  grid-column: 1 / -1;
+  height: 0.6rem;
+}
+
 .ss-map .c {
   position: relative;
   height: 1.9rem;
@@ -592,7 +597,11 @@ pre > code {
 
 @media (max-width: 576px) {
   .ss-map {
-    grid-template-columns: 6.5rem repeat(8, 1fr);
+    grid-template-columns: 8rem repeat(8, 1fr);
+  }
+
+  .ss-map > code {
+    font-size: 0.7rem;
   }
 
   .ss-map .h {

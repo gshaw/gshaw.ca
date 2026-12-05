@@ -14,7 +14,7 @@ hide_footer: true
   <h2>Agent skills, from issue to production</h2>
 </hgroup>
 
-<div class="ss-map" role="img" aria-label="Steps each to command runs: to issue files an issue and stops. to spec runs issue, spec write, spec review. to pr runs pr build, pr review. to try adds try. to merge runs pr build, pr review, merge. to ship adds deploy. to issue ship files an issue first, with no spec. to spec try and to spec ship run to spec first.">
+<div class="ss-map" role="img" aria-label="Steps each to command runs: to issue files an issue and stops. to spec runs issue, spec write, spec review. to pr runs pr build, pr review. to try adds try. to merge runs pr build, pr review, merge. to ship adds deploy. to issue ship files an issue first, with no spec. to spec try and to spec ship run to spec first. With quick, each skips pr review.">
   <span></span><span class="h"><code>issue</code></span><span class="h"><code>spec write</code></span><span class="h"><code>spec review</code></span><span class="h"><code>pr build</code></span><span class="h"><code>pr review</code></span><span class="h"><code>try</code></span><span class="h"><code>merge</code></span><span class="h"><code>deploy</code></span>
   <code>to issue</code><span class="c e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
   <code>to spec</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
@@ -25,6 +25,11 @@ hide_footer: true
   <code>to issue ship</code><span class="c r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
   <code>to spec try</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span>
   <code>to spec ship</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
+  <span class="g"></span>
+  <code>to pr quick</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
+  <code>to try quick</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span>
+  <code>to ship quick</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
+  <code>to spec ship quick</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
 </div>
 
 <dl class="ss-cmds">
