@@ -1,197 +1,98 @@
 ---
 title: shawstack
-description: Command reference for shawstack.
+description: Gerry's agent skills, from issue to production.
 hide_header: true
 hide_footer: true
 ---
 
-<!-- cspell:ignore shawstack totry toship sarduty redline gpx sd eli5 -->
+<!-- cspell:ignore shawstack sarduty redline eli5 -->
 
-# shawstack
+<div class="ss">
 
-```text
-issue → spec write → pr build → try → merge or ship
-totry and toship run that whole line from one thread; fast skips issue and spec
+<hgroup>
+  <h1>shawstack</h1>
+  <h2>Agent skills, from issue to production</h2>
+</hgroup>
 
-Plan     issue, spec, next, redline
-Build    totry, toship, pr, try
-Review   vet
-Land     rebase, merge, ship
-```
+<ol class="ss-flow">
+  <li><code>issue</code><small>file it</small></li>
+  <li><code>spec</code><small>plan it</small></li>
+  <li><code>pr</code><small>build it, Sol reviews</small></li>
+  <li><code>try</code><small>click through it</small></li>
+  <li><code>ship</code><small>merge and release</small></li>
+</ol>
 
-## totry
+<dl class="ss-cmds">
+  <dt><code>to spec</code></dt><dd>Issue, spec, spec review</dd>
+  <dt><code>to try</code></dt><dd>PR, PR review, try</dd>
+  <dt><code>to merge</code></dt><dd>PR, PR review, merge</dd>
+  <dt><code>to ship</code></dt><dd>PR, PR review, merge, release</dd>
+  <dt><code>to spec ship</code></dt><dd><code>to spec</code>, then <code>to ship</code></dd>
+  <dt><code>to ship 1131</code></dt><dd>From an issue or PR</dd>
+  <dt><code>to ship: idea</code></dt><dd>From the idea typed here</dd>
+  <dt><code>to ship quick</code></dt><dd>Skip PR review</dd>
+</dl>
 
-Take an idea in this thread to a PR to try.
+<p class="ss-note"><code>/name</code> in Claude Code, <code>$name</code> in Codex. A repo name goes before the number: <code>vet sarduty 1126</code>. Every skill takes <code>help</code>. Say <code>stop</code> to end a run at its next step.</p>
 
-```text
-totry              issue, spec, build, Sol's review, then run it to try
-totry fast         no issue or spec: build from the idea's own words
-totry fast: idea   fast, with the idea as written here
-totry fast sarduty build in another repo: a new thread in its project runs it
-totry 1131         start from that issue
-totry help         this
+## Plan
 
-Leaves the PR open. Next: toship 1131, or say what to change.
-```
+<dl class="ss-cmds">
+  <dt><code>issue</code></dt><dd>File an issue from this thread</dd>
+  <dt><code>issue &lt;link&gt;</code></dt><dd>From another thread</dd>
+  <dt><code>spec write 111</code></dt><dd>Write the spec, Sol reviews, pin it</dd>
+  <dt><code>spec write 111 quick</code></dt><dd>No review</dd>
+  <dt><code>spec write 111: note</code></dt><dd>Next version, changed as noted</dd>
+  <dt><code>spec review 111</code></dt><dd>Review the pinned spec again</dd>
+  <dt><code>next</code></dt><dd>What's in flight, what to start</dd>
+  <dt><code>redline</code></dt><dd>Mockups and marked screenshots</dd>
+</dl>
 
-## toship
+## Build
 
-Take an idea in this thread to production.
+<dl class="ss-cmds">
+  <dt><code>pr build 111</code></dt><dd>Build from the spec, Sol reviews the PR</dd>
+  <dt><code>pr build 111 quick</code></dt><dd>No review</dd>
+  <dt><code>pr review 1126</code></dt><dd>Sol finds, this thread fixes, 3 rounds max</dd>
+  <dt><code>try 1126</code></dt><dd>Run it as built, list what to click</dd>
+</dl>
 
-```text
-toship             issue, spec, build, Sol's review, then merge and release
-toship fast        no issue or spec: build from the idea's own words
-toship fast: idea  fast, with the idea as written here
-toship fast sarduty build in another repo: a new thread in its project runs it
-toship 1131        start from that issue
-toship help        this
+## Review
 
-Asks you only when a step can't go on. Say "stop" in this thread to end it at the next step.
-```
+<dl class="ss-cmds">
+  <dt><code>vet 1126</code></dt><dd>Full review, posted to the PR</dd>
+  <dt><code>vet</code></dt><dd>Only what changed since the last vet</dd>
+  <dt><code>vet full</code></dt><dd>The whole PR again</dd>
+  <dt><code>vet stack 1126</code></dt><dd>The stack ending at 1126</dd>
+  <dt><code>vet 1126 dry</code></dt><dd>Chat only; <code>post</code> sends it later</dd>
+  <dt><code>fix</code></dt><dd>Fix every open finding, re-vet</dd>
+  <dt><code>fix 1, 4</code></dt><dd>Just those</dd>
+  <dt><code>drop 4: why</code></dt><dd>Overrule a finding</dd>
+  <dt><code>later 4</code></dt><dd>Move it to a follow-up issue</dd>
+</dl>
 
-## issue
+<p class="ss-note">✅ Approved · ⚠️ Should fix · 🚨 Must fix</p>
 
-File a GitHub issue from a conversation, then show it.
+## Land
 
-```text
-issue                  file from this thread, in this repo
-issue sarduty          the same, filed in another of Gerry's repos
-issue <thread link>    file from another T3 thread (add a repo name to file it elsewhere)
-issue help             this
+<dl class="ss-cmds">
+  <dt><code>rebase 1126</code></dt><dd>Onto main with its stack, wait for CI</dd>
+  <dt><code>merge 1126</code></dt><dd>Squash-merge once vet approves</dd>
+  <dt><code>merge 1126 anyway</code></dt><dd>Without vet's approval</dd>
+  <dt><code>ship 1126</code></dt><dd>Merge, then deploy or TestFlight</dd>
+  <dt><code>ship 1126 anyway</code></dt><dd>Without vet's approval</dd>
+  <dt><code>ship main</code></dt><dd>Release main as it is</dd>
+</dl>
 
-Files without asking, unless it finds one already filed. Wrong one? Say so and it's edited or deleted.
-```
+## Also
 
-## spec
+<dl class="ss-cmds">
+  <dt><code>eli5</code></dt><dd>Say that again, plainly</dd>
+  <dt><code>max</code></dt><dd>This turn at max effort</dd>
+  <dt><code>am</code></dt><dd>Fetch forwarded mail into <code>Inbox/</code></dd>
+  <dt><code>gpx-tour</code></dt><dd>Walking-tour GPX from a trip plan</dd>
+  <dt><code>sd-chores</code></dt><dd>Chore lines from the day's merged PRs</dd>
+  <dt><code>shawstack</code></dt><dd>This page, in the thread</dd>
+</dl>
 
-Write an issue's spec, reviewed by Sol, pinned on the issue.
-
-```text
-spec write 111          write it, have Sol review the draft, then post and pin it (another repo: spec write bunter 111)
-spec write 111 quick    write it and pin it, no review
-spec write 111: note    the next version, changed as the note says, reviewed the same way
-spec review 111         review the pinned spec again: after a hand edit, a quick write, or another writer's spec
-spec help               this
-```
-
-## pr
-
-Build a PR from a spec, and review it with Sol.
-
-```text
-pr build 111         build issue 111 from its pinned spec, open the PR, and review it with Sol
-pr build 111 quick   build it and open the PR, no review
-pr build fast <file> build from a brief, no issue or spec (totry and toship's fast lane)
-pr review 1126       Sol vets the PR each round and posts; this thread fixes and pushes (another repo: pr review sarduty 1126)
-pr review            this thread's PR: after changes made outside a loop, a quick build, or a PR built another way
-pr help              this
-
-3 rounds at most, and a 4th that only checks round 3's fixes. Stops early on an approval, and stops for you on a finding that won't settle or a product choice.
-```
-
-## try
-
-Run a PR exactly as built, and list what to click.
-
-```text
-try              this thread's PR
-try 1126         that PR (another repo: try sarduty 1126)
-try help         this
-
-Never rebases or pushes. Says how far behind main it is; rebase 1126 brings it up.
-```
-
-## vet
-
-Review a PR, post the verdict, fix what it finds.
-
-```text
-vet                    this thread's PR: only what changed since the last vet
-vet 123                PR 123 (another repo: vet sarduty 123)
-vet full               read the whole PR again
-vet stack 123          the stack ending at 123, as one unit
-fix                    every open finding but the Skips and Not a bug: one commit each, push, vet the new head
-fix 1, 4               just those (fix 4: Y takes a Propose's other choice)
-drop 4: reason         overrule a finding and recount the verdict
-later 4                move a finding to a follow-up issue and recount
-vet 123 dry            review in chat only; post nothing
-vet 123 dry json f     the same, and write the result as JSON to f
-post                   post the last dry vet (same head only)
-vet help               this
-
-Verdicts   ✅ Approved · ⚠️ Should fix · 🚨 Must fix
-
-fix, drop and later read the PR's latest vet, so they work from any thread.
-```
-
-## rebase
-
-Rebase a PR or its stack onto main, push, and wait for CI.
-
-```text
-rebase           this thread's PR, and the stack it's in
-rebase 1126      that PR (another repo: rebase sarduty 1126)
-rebase help      this
-
-Asks you only for a conflict that needs a judgement call.
-```
-
-## merge
-
-Rebase if behind, wait for CI, squash-merge, and watch main.
-
-```text
-merge              this thread's PR
-merge 1126         that PR (another repo: merge sarduty 1126)
-merge 1126 anyway  without vet's approval: a quick build, a revert
-merge help         this
-
-If the merge turns main red: rerun once, then revert and try one fix through Sol's review.
-Asks you only when that runs out. Say "stop" in this thread to end it at the next step.
-```
-
-## ship
-
-Merge, then release: a deploy on the web, a TestFlight build on iOS.
-
-```text
-ship               this thread's PR
-ship 1126          that PR (another repo: ship sarduty 1126)
-ship 1126 anyway   without vet's approval
-ship main          release main as it is: an iOS build after a few merges, or a retry
-ship help          this
-
-A failure gets one retry, or a revert and one fix. Asks you only when that runs out.
-Say "stop" in this thread to end it at the next step.
-```
-
-## next
-
-```text
-next                   plan for what's in flight and what to start
-next widget            the same, focused (e.g. "just the PRs")
-```
-
-## redline
-
-```text
-redline <what>         mockups or design options, shown inline
-redline 1126           marked screenshots for that issue or PR
-```
-
-## Everyday
-
-```text
-shawstack              this cheat sheet, in the thread
-shawstack ship         one skill's commands
-eli5                   say the last answer again, plainly
-eli5 <what>            explain that plainly
-max <request>          run this one turn at max effort
-am                     pull forwarded mail into this repo's Inbox/
-am send                send mail from the agent address
-gpx-tour <trip>        walking-tour GPX from a trip plan, hours checked
-sd-chores              three SAR Duty chore lines from today's merged PRs
-sd-chores yesterday    or a date, e.g. 2026-10-26
-```
-
-`review-loop` and `to` are never typed: `spec review`, `pr review`, `totry` and `toship` run them.
+</div>
