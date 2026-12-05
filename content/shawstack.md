@@ -35,7 +35,7 @@ hide_footer: true
   <dt><code>to ship quick</code></dt><dd>Skip PR review</dd>
 </dl>
 
-<p class="ss-note"><code>to</code> starts from this thread unless given a number or an idea. Sol reviews, or Opus when Sol is out. <code>/name</code> in Claude Code, <code>$name</code> in Codex. A repo name runs it there: <code>to ship sarduty 1131</code>. Every skill takes <code>help</code>. Say <code>stop</code> to end a run at its next step.</p>
+<p class="ss-note"><code>to</code> starts from this thread unless given a number or an idea. <code>issue</code> or <code>spec</code> goes before any later stop: <code>to issue pr</code>, <code>to spec ship</code>. Sol reviews, or Opus when Sol is out. <code>/name</code> in Claude Code, <code>$name</code> in Codex. A repo name runs it there: <code>to ship sarduty 1131</code>. Every skill takes <code>help</code>. Say <code>stop</code> to end a run at its next step.</p>
 
 ## Plan
 
