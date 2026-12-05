@@ -48,7 +48,7 @@ hide_footer: true
   <dt><code>spec write 111</code></dt><dd>Write the spec, Sol reviews, pin it</dd>
   <dt><code>spec write 111 quick</code></dt><dd>No review</dd>
   <dt><code>spec write 111: note</code></dt><dd>Next version, changed as noted</dd>
-  <dt><code>spec review 111</code></dt><dd>Review the pinned spec again</dd>
+  <dt><code>spec review 111</code></dt><dd>Sol reviews the pinned spec, this thread fixes, 3 rounds max</dd>
   <dt><code>next</code></dt><dd>What's in flight, what to start</dd>
   <dt><code>redline</code></dt><dd>Mockups and marked screenshots</dd>
 </dl>
@@ -58,7 +58,7 @@ hide_footer: true
 <dl class="ss-cmds">
   <dt><code>pr build 111</code></dt><dd>Build from the spec, Sol reviews the PR</dd>
   <dt><code>pr build 111 quick</code></dt><dd>No review</dd>
-  <dt><code>pr review 1126</code></dt><dd>Sol finds, this thread fixes, 3 rounds max</dd>
+  <dt><code>pr review 1126</code></dt><dd>Sol vets the PR, this thread fixes, 3 rounds max</dd>
   <dt><code>try 1126</code></dt><dd>Run it as built, list what to click</dd>
 </dl>
 
