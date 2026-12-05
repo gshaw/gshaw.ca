@@ -14,8 +14,8 @@ hide_footer: true
   <h2>Agent skills, from issue to production</h2>
 </hgroup>
 
-<div class="ss-map" role="img" aria-label="Steps each to command runs: to spec runs issue, spec, spec review. to try runs PR, PR review, try. to merge runs PR, PR review, merge. to ship adds deploy. to spec try and to spec ship run to spec first.">
-  <span></span><span class="h">issue</span><span class="h">spec</span><span class="h">spec review</span><span class="h">PR</span><span class="h">PR review</span><span class="h">try</span><span class="h">merge</span><span class="h">deploy</span>
+<div class="ss-map" role="img" aria-label="Steps each to command runs: to spec runs issue, spec write, spec review. to try runs pr build, pr review, try. to merge runs pr build, pr review, merge. to ship adds deploy. to spec try and to spec ship run to spec first.">
+  <span></span><span class="h"><code>issue</code></span><span class="h"><code>spec write</code></span><span class="h"><code>spec review</code></span><span class="h"><code>pr build</code></span><span class="h"><code>pr review</code></span><span class="h"><code>try</code></span><span class="h"><code>merge</code></span><span class="h">deploy</span>
   <code>to spec</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
   <code>to try</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span>
   <code>to merge</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l e"><span class="d"></span></span><span class="c"></span>

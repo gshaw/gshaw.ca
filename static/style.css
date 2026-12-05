@@ -510,6 +510,14 @@ pre > code {
   font-size: 0.8rem;
 }
 
+.ss-map .h code {
+  padding: 0;
+  white-space: normal;
+  font-size: 0.75rem;
+  color: var(--muted-color);
+  background: none;
+}
+
 .ss-map .c {
   position: relative;
   height: 1.9rem;
