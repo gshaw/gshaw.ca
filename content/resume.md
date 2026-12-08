@@ -13,11 +13,12 @@ hide_footer: true
 - [gerry_shaw@yahoo.com](mailto:gerry_shaw@yahoo.com?subject=Resume)
 - [gshaw.ca](https://gshaw.ca)
 - [landnav.app](https://landnav.app)
+- [sarduty.com](https://sarduty.com)
 - [github.com/gshaw](https://github.com/gshaw)
 
 ### Career Highlights
 
-- Over thirty years software development / team lead experience developing world class gaming, web and mobile software.
+- Over thirty five years software development / team lead experience developing world class gaming, web and mobile software.
 - Over 4 years of strategic business experience as a head of technology as an executive leadership team member.
 - Proficient in Swift, Objective-C, Ruby, Elixir, Rust, C/C++, C#, HTML/CSS/JS
 - Bachelor of Applied Science, major in Computer Science
