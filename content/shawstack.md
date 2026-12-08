@@ -97,8 +97,6 @@ hide_footer: true
   <dt><code>max</code></dt><dd>This turn at max effort</dd>
   <dt><code>am</code></dt><dd>Fetch forwarded mail into <code>Inbox/</code></dd>
   <dt><code>am send</code></dt><dd>Send mail from the agent address</dd>
-  <dt><code>gpx-tour</code></dt><dd>Walking-tour GPX from a trip plan</dd>
-  <dt><code>sd-chores</code></dt><dd>Chore lines from the day's merged PRs</dd>
   <dt><code>shawstack</code></dt><dd>This page, in the thread</dd>
   <dt><code>shawstack to</code></dt><dd>One skill's commands</dd>
 </dl>
