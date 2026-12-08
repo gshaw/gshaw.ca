@@ -1,7 +1,6 @@
 ---
 title: shawstack
 description: Gerry's agent skills, from issue to production.
-hide_header: true
 hide_footer: true
 ---
 
