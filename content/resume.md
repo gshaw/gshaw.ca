@@ -18,11 +18,11 @@ hide_footer: true
 
 ### Career Highlights
 
-- Over thirty five years software development / team lead experience developing world class gaming, web and mobile software.
+- Over thirty years software development / team lead experience developing world class gaming, web and mobile software.
 - Over 4 years of strategic business experience as a head of technology as an executive leadership team member.
-- Proficient in Swift, Objective-C, Ruby, Elixir, Rust, C/C++, C#, HTML/CSS/JS
+- Builds and ships software by directing AI coding agents: specs, reviews, tests, and production deploys, in Swift, Elixir, Ruby and the web.
 - Bachelor of Applied Science, major in Computer Science
-- Emergency medical background with 5 years BC Ambulance Service experience and 8 years Search and Rescue
+- Emergency medical background with 5 years BC Ambulance Service experience and Search and Rescue volunteer since 2016
 
 ### Work Experience
 
@@ -33,6 +33,8 @@ hide_footer: true
 2021 - Present
 
 I'm currently building and selling [Land Nav](https://landnav.app), a land navigation app built for iOS. It's a solo operation with myself designing, building, and marketing the application. The app is built entirely in SwiftUI and integrates with Mapbox and other services.
+
+I also build and run [SAR Duty](https://sarduty.com), a web app that cuts paperwork for search and rescue teams: tax credit letters, ID cards in Apple and Google Wallet, attendance, and reports. It's built in Elixir and Phoenix.
 
 #### Head of Technology
 
