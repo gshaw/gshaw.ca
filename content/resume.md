@@ -36,7 +36,9 @@ I build and run [SAR Duty](https://sarduty.com), a web app that cuts paperwork f
 
 I also build and sell [Land Nav](https://landnav.app), a land navigation app for iOS. It's a solo operation with myself designing, building, and marketing the application. The app is built entirely in SwiftUI and integrates with Mapbox and other services.
 
-From 2024 to 2026 I built the onNAV Marine and Anchor Alert iOS apps for onNAV on contract.
+From 2024 to 2026 I built two iOS apps for onNAV on contract: [onNAV Marine](https://apps.apple.com/us/app/onnav-marine/id1557830177), with charts, tides and lightning alerts for boaters, and [Anchor Alert](https://apps.apple.com/us/app/onnav-anchor-alert/id6792599887), which watches an anchored boat and alerts the crew when it drags.
+
+My own smaller apps are [AED Sim](https://aedsim.com), a defibrillator simulator for CPR training, [Birds Near Me](https://birdsnearme.com), a worldwide birding guide, and [Little Faker](https://littlefaker.gshaw.ca), a fake text generator for the Mac.
 
 #### Head of Technology
 
