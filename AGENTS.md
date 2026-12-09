@@ -24,9 +24,9 @@ real change to the project's shape; ask first.
 ```sh
 mise run dev       # https://gs.dev.gshaw.ca, hugo on :4030 with live reload
 mise run check     # build + spell + markdownlint + internal links
-mise run deploy    # guard, check, push, wait for the build, verify
+mise run deploy    # site deploy: guard, check, wait for the build, verify
 mise run verify    # curl the live site
-mise run deploy-status  # is main live?
+mise run deploy-status  # site status: is main live?
 ```
 
 **The dev URL is `https://gs.dev.gshaw.ca`**, on the Mac and the phone over the tailnet.
@@ -54,11 +54,12 @@ production; any other branch runs `wrangler preview`, which gives it a Preview U
 **Every change lands through a PR, squash-merged** (2026-11-21). Never push to `main`.
 Branch, open the PR, and Workers Builds comments its Preview URL. `gh pr merge --squash`
 is the deploy, since Workers Builds deploys every push to `main`. Then pull `main` and
-run `mise run deploy`: `scripts/deploy-guard.sh` refuses unless the checkout is clean
-and is `main` level with `origin/main`, or a detached HEAD at `origin/main`, as in a
-scratch worktree of the commit. Then it runs `check`, waits for the "Workers Builds:
-gshaw-ca" check run on the commit (`scripts/build-status.sh --wait`) and runs `verify`.
-It never pushes. The wider rule and the list of sites are in
+run `mise run deploy`, which runs `site deploy gshaw-ca`. `site` is dotfiles' command
+(`~/.local/bin/site`), so the task only runs on Gerry's Mac. Its guard refuses unless the
+checkout is clean and is `main` level with `origin/main`, or a detached HEAD at
+`origin/main`, as in a scratch worktree of the commit. Then it runs `check`, waits for the
+"Workers Builds: gshaw-ca" check run on the commit and runs `verify`. `mise run
+deploy-status` is `site status gshaw-ca`. It never pushes. The wider rule and the list of sites are in
 [Workshop's deploy note](https://github.com/gshaw/Workshop/blob/main/Tooling/deploy.md).
 
 Bunter deploys with `mise run deploy` after the merge, from a clean `main` or a detached

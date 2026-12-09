@@ -44,16 +44,10 @@ echo "404 page works"
 """
 
 # Changes land through a squash-merged PR, and Workers Builds deploys main on its own.
-# This confirms it: the checkout must be origin/main, then check, wait for the build, verify.
+# `site` is dotfiles' command (~/.local/bin/site), so this only runs on Gerry's Mac.
 # See Workshop's Tooling/deploy.md.
 [tasks.deploy]
-run = [
-  "scripts/deploy-guard.sh",
-  "mise run check",
-  "scripts/build-status.sh --wait",
-  "mise run verify",
-  'echo "✅ $(git rev-parse --short HEAD) is live on gshaw.ca and verified."',
-]
+run = "site deploy gshaw-ca"
 
 [tasks.deploy-status]
-run = "scripts/build-status.sh"
+run = "site status gshaw-ca"
