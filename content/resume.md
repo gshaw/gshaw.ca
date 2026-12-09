@@ -12,8 +12,8 @@ hide_footer: true
 
 - [gerry_shaw@yahoo.com](mailto:gerry_shaw@yahoo.com?subject=Resume)
 - [gshaw.ca](https://gshaw.ca)
-- [landnav.app](https://landnav.app)
 - [sarduty.com](https://sarduty.com)
+- [landnav.app](https://landnav.app)
 - [github.com/gshaw](https://github.com/gshaw)
 
 ### Career Highlights
