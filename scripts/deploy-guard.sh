@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Refuses a deploy unless what's on disk is a commit on GitHub's main, so what's
 # live is always one: a clean main, or a clean detached HEAD at origin/main, as
-# in a scratch worktree of the commit. The same file in every site repo; the
-# rule and the list of sites are in Workshop's Tooling/deploy.md.
+# in a scratch worktree of the commit. The rule and the list of sites are in
+# Workshop's Tooling/deploy.md.
 #
 #   scripts/deploy-guard.sh                # a Worker: main must equal origin/main
 #   scripts/deploy-guard.sh --allow-ahead  # Workers Builds: the push is the deploy
