@@ -1,7 +1,6 @@
 ---
 title: shawstack
 description: Gerry's agent skills, from issue to production.
-hide_header: true
 hide_footer: true
 ---
 
@@ -95,8 +94,6 @@ hide_footer: true
 <dl class="ss-cmds">
   <dt><code>eli5</code></dt><dd>Say that again, plainly</dd>
   <dt><code>max</code></dt><dd>This turn at max effort</dd>
-  <dt><code>am</code></dt><dd>Fetch forwarded mail into <code>Inbox/</code></dd>
-  <dt><code>am send</code></dt><dd>Send mail from the agent address</dd>
   <dt><code>shawstack</code></dt><dd>This page, in the thread</dd>
   <dt><code>shawstack to</code></dt><dd>One skill's commands</dd>
 </dl>
