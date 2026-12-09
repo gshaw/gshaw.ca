@@ -4,7 +4,7 @@ description: Gerry's agent skills, from issue to production.
 hide_footer: true
 ---
 
-<!-- cspell:ignore shawstack sarduty redline eli5 -->
+<!-- cspell:ignore shawstack redline eli5 -->
 
 <div class="ss">
 

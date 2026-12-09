@@ -12,6 +12,7 @@ hide_footer: true
 
 - [gerry_shaw@yahoo.com](mailto:gerry_shaw@yahoo.com?subject=Resume)
 - [gshaw.ca](https://gshaw.ca)
+- [sarduty.com](https://sarduty.com)
 - [landnav.app](https://landnav.app)
 - [github.com/gshaw](https://github.com/gshaw)
 
@@ -19,9 +20,9 @@ hide_footer: true
 
 - Over thirty years software development / team lead experience developing world class gaming, web and mobile software.
 - Over 4 years of strategic business experience as a head of technology as an executive leadership team member.
-- Proficient in Swift, Objective-C, Ruby, Elixir, Rust, C/C++, C#, HTML/CSS/JS
+- Builds and ships software by directing AI coding agents: specs, reviews, tests, and production deploys, in Swift, Elixir, Ruby and the web.
 - Bachelor of Applied Science, major in Computer Science
-- Emergency medical background with 5 years BC Ambulance Service experience and 8 years Search and Rescue
+- Emergency medical background with 5 years BC Ambulance Service experience and Search and Rescue volunteer since 2016
 
 ### Work Experience
 
@@ -31,7 +32,11 @@ hide_footer: true
 
 2021 - Present
 
-I'm currently building and selling [Land Nav](https://landnav.app), a land navigation app built for iOS. It's a solo operation with myself designing, building, and marketing the application. The app is built entirely in SwiftUI and integrates with Mapbox and other services.
+I build and run [SAR Duty](https://sarduty.com), a web app that cuts paperwork for search and rescue teams: tax credit letters, ID cards in Apple and Google Wallet, attendance, and reports. It's built in Elixir and Phoenix.
+
+I also build and sell [Land Nav](https://landnav.app), a land navigation app for iOS. It's a solo operation with myself designing, building, and marketing the application. The app is built entirely in SwiftUI and integrates with Mapbox and other services.
+
+From 2024 to 2026 I built two iOS apps for onNAV on contract: [onNAV Marine](https://apps.apple.com/us/app/onnav-marine/id1557830177), with charts, tides and lightning alerts for boaters, and [Anchor Alert](https://apps.apple.com/us/app/onnav-anchor-alert/id6792599887), which watches an anchored boat and alerts the crew when it drags.
 
 #### Head of Technology
 
@@ -56,7 +61,7 @@ Electronic Arts Inc.
 
 Lead Engineer for all PlayStation Portable (PSP) and Nintendo DS products done at EA Canada. Managed the build process, pipelines, tools and help with setting standards for 10+ simultaneous projects for a large (300+ person) group. As required worked directly on games implementing features as required.
 
-Two year sabbatical allowed time for travel, completing my schooling and expanding my skills. Among other things I developed Nant during this time.
+Two year sabbatical allowed time for travel, completing my schooling and expanding my skills.
 
 #### Software Engineer
 
@@ -86,7 +91,7 @@ Bachelor of Applied Science, major in Computer Science.
 Emergency Medical Responder and Primary Care Paramedic programs.<br>
 Ground Search and Rescue and additional related courses.
 
-### Side Projects and Open Source
+### Side Projects
 
 ---
 
@@ -104,8 +109,3 @@ Designed and created a worldwide field guide for birders integrating data from e
 
 Designed and created a simple macOS app for generating fake text. Available on the macOS App Store.<br>
 [littlefaker.gshaw.ca](https://littlefaker.gshaw.ca)
-
-#### Nant - A .NET Build Tool
-
-Founding developer and project coordinator for an open source cross platform build tool written in C# on the .NET platform. Used by Intel, Microsoft, ActiveState, Mono, and many other companies and projects.<br>
-[github.com/nant/nant](https://github.com/nant/nant/)
