@@ -13,31 +13,38 @@ hide_footer: true
   <h2>Agent skills, from issue to production</h2>
 </hgroup>
 
-<div class="ss-map" role="img" aria-label="Steps each to command runs: to issue files an issue and stops. to spec runs issue, spec write, spec review. to pr runs pr build, pr review. to try adds try. to merge runs pr build, pr review, merge. to ship adds deploy. to issue ship files an issue first, with no spec. to spec ship runs to spec first. With quick, each skips pr review.">
-  <span></span><span class="h"><code>issue</code></span><span class="h"><code>spec write</code></span><span class="h"><code>spec review</code></span><span class="h"><code>pr build</code></span><span class="h"><code>pr review</code></span><span class="h"><code>try</code></span><span class="h"><code>merge</code></span><span class="h"><code>deploy</code></span>
+<div class="ss-map" role="img" aria-label="Steps each to command runs: to issue files an issue and stops. to spec files it and writes a spec Sol reviews. to pr builds the PR. to review adds Sol's review. to try adds try. to merge runs pr, review, merge. to ship adds deploy. to issue ship files an issue first, with no spec. to spec ship runs to spec first. to rebase rebases a PR and its stack; to rebase review and to rebase try rebase first. With quick, each skips Sol's reviews.">
+  <span></span><span class="h"><code>issue</code></span><span class="h"><code>spec</code></span><span class="h"><code>pr</code></span><span class="h"><code>rebase</code></span><span class="h"><code>review</code></span><span class="h"><code>try</code></span><span class="h"><code>merge</code></span><span class="h"><code>deploy</code></span>
   <code>to issue</code><span class="c e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
-  <code>to spec</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
-  <code>to pr</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span>
-  <code>to try</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span>
-  <code>to merge</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l e"><span class="d"></span></span><span class="c"></span>
-  <code>to ship</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
-  <code>to issue ship</code><span class="c r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
-  <code>to spec ship</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
+  <code>to spec</code><span class="c r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
+  <code>to pr</code><span class="c"></span><span class="c"></span><span class="c e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
+  <code>to review</code><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span>
+  <code>to try</code><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span>
+  <code>to merge</code><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l e"><span class="d"></span></span><span class="c"></span>
+  <code>to ship</code><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
+  <code>to issue ship</code><span class="c r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
+  <code>to spec ship</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
   <span class="g"></span>
-  <code>to pr quick</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
-  <code>to ship quick</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
-  <code>to spec ship quick</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
+  <code>to rebase</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
+  <code>to rebase review</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span>
+  <code>to rebase try</code><span class="c"></span><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span>
+  <span class="g"></span>
+  <code>to spec quick</code><span class="c r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span><span class="c"></span>
+  <code>to ship quick</code><span class="c"></span><span class="c"></span><span class="c r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
+  <code>to spec ship quick</code><span class="c r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"><span class="d"></span></span><span class="c l r"></span><span class="c l r"></span><span class="c l r"></span><span class="c l r"><span class="d"></span></span><span class="c l e"><span class="d"></span></span>
 </div>
 
 <dl class="ss-cmds">
   <dt><code>to ship 1131</code></dt><dd>From issue 1131, built from its spec if it has one</dd>
   <dt><code>to ship 1140</code></dt><dd>From PR 1140, review skipped if approved</dd>
+  <dt><code>to review 1140</code></dt><dd>Sol reviews PR 1140, this thread fixes</dd>
   <dt><code>to ship: idea</code></dt><dd>From the idea typed here</dd>
   <dt><code>to spec 1131: note</code></dt><dd>Revise issue 1131's spec</dd>
-  <dt><code>to ship quick</code></dt><dd>Skip PR review</dd>
+  <dt><code>to ship quick</code></dt><dd>Skip Sol's reviews, spec and PR</dd>
+  <dt><code>to ship x1</code></dt><dd>1 review round; 3 by default, up to <code>x5</code></dd>
 </dl>
 
-<p class="ss-note"><code>to</code> starts from this thread unless given a number or an idea. <code>issue</code> or <code>spec</code> goes before any later stop: <code>to issue pr</code>, <code>to spec ship</code>. Sol reviews, or Opus when Sol is out. <code>/name</code> in Claude Code, <code>$name</code> in Codex. Without a number, a skill works on this thread's PR. A repo name runs it there: <code>to ship sarduty 1131</code>. Every skill takes <code>help</code>. Say <code>stop</code> to end a run at its next step.</p>
+<p class="ss-note"><code>to</code> starts from this thread unless given a number or an idea. <code>issue</code>, <code>spec</code> or <code>rebase</code> goes before any later stop: <code>to spec ship</code>, <code>to rebase try</code>. Sol reviews, or Opus when Sol is out. <code>/name</code> in Claude Code, <code>$name</code> in Codex. Without a number, a skill works on this thread's PR. A repo name runs it there: <code>to ship sarduty 1131</code>. Every skill takes <code>help</code>. Say <code>stop</code> to end a run at its next step.</p>
 
 ## Plan
 
@@ -47,7 +54,7 @@ hide_footer: true
   <dt><code>spec write 111</code></dt><dd>Write the spec, Sol reviews, pin it</dd>
   <dt><code>spec write 111 quick</code></dt><dd>No review</dd>
   <dt><code>spec write 111: note</code></dt><dd>Next version, changed as noted</dd>
-  <dt><code>spec review 111</code></dt><dd>Sol reviews the pinned spec, this thread fixes, 3 rounds max</dd>
+  <dt><code>spec review 111</code></dt><dd>Sol reviews the pinned spec, this thread fixes, 3 rounds, up to <code>x5</code></dd>
   <dt><code>next</code></dt><dd>What's in flight, what to start</dd>
   <dt><code>redline</code></dt><dd>Mockups and marked screenshots</dd>
 </dl>
@@ -55,9 +62,6 @@ hide_footer: true
 ## Build
 
 <dl class="ss-cmds">
-  <dt><code>pr build 111</code></dt><dd>Build from the spec, Sol reviews the PR</dd>
-  <dt><code>pr build 111 quick</code></dt><dd>No review</dd>
-  <dt><code>pr review 1126</code></dt><dd>Sol vets the PR, this thread fixes, 3 rounds max</dd>
   <dt><code>try 1126</code></dt><dd>Run it as built, list what to click</dd>
 </dl>
 
