@@ -32,9 +32,11 @@ hide_footer: true
 
 2021 - Present
 
-I'm currently building and selling [Land Nav](https://landnav.app), a land navigation app built for iOS. It's a solo operation with myself designing, building, and marketing the application. The app is built entirely in SwiftUI and integrates with Mapbox and other services.
+I build and run [SAR Duty](https://sarduty.com), a web app that cuts paperwork for search and rescue teams: tax credit letters, ID cards in Apple and Google Wallet, attendance, and reports. It's built in Elixir and Phoenix.
 
-I also build and run [SAR Duty](https://sarduty.com), a web app that cuts paperwork for search and rescue teams: tax credit letters, ID cards in Apple and Google Wallet, attendance, and reports. It's built in Elixir and Phoenix.
+I also build and sell [Land Nav](https://landnav.app), a land navigation app for iOS. It's a solo operation with myself designing, building, and marketing the application. The app is built entirely in SwiftUI and integrates with Mapbox and other services.
+
+From 2024 to 2026 I built the onNAV Marine and Anchor Alert iOS apps for onNAV on contract.
 
 #### Head of Technology
 
