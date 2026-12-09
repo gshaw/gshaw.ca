@@ -60,6 +60,8 @@ gshaw-ca" check run on the commit (`scripts/build-status.sh --wait`) and runs `v
 It never pushes. The wider rule and the list of sites are in
 [Workshop's deploy note](https://github.com/gshaw/Workshop/blob/main/Tooling/deploy.md).
 
+Bunter deploys with `mise run deploy`, from a clean `main` after the merge.
+
 GitHub Actions runs `mise run -c check` on pushes and PRs; it doesn't block Cloudflare.
 
 Suppress a check inline, with a reason, in the file that provoked it
