@@ -61,7 +61,7 @@ Electronic Arts Inc.
 
 Lead Engineer for all PlayStation Portable (PSP) and Nintendo DS products done at EA Canada. Managed the build process, pipelines, tools and help with setting standards for 10+ simultaneous projects for a large (300+ person) group. As required worked directly on games implementing features as required.
 
-Two year sabbatical allowed time for travel, completing my schooling and expanding my skills. Among other things I developed Nant during this time.
+Two year sabbatical allowed time for travel, completing my schooling and expanding my skills.
 
 #### Software Engineer
 
@@ -91,7 +91,7 @@ Bachelor of Applied Science, major in Computer Science.
 Emergency Medical Responder and Primary Care Paramedic programs.<br>
 Ground Search and Rescue and additional related courses.
 
-### Side Projects and Open Source
+### Side Projects
 
 ---
 
@@ -109,8 +109,3 @@ Designed and created a worldwide field guide for birders integrating data from e
 
 Designed and created a simple macOS app for generating fake text. Available on the macOS App Store.<br>
 [littlefaker.gshaw.ca](https://littlefaker.gshaw.ca)
-
-#### Nant - A .NET Build Tool
-
-Founding developer and project coordinator for an open source cross platform build tool written in C# on the .NET platform. Used by Intel, Microsoft, ActiveState, Mono, and many other companies and projects.<br>
-[github.com/nant/nant](https://github.com/nant/nant/)
