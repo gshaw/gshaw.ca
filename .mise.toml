@@ -45,8 +45,6 @@ echo "404 page works"
 
 # Changes land through a squash-merged PR, and Workers Builds deploys main on its own.
 # `site` is dotfiles' command (~/.local/bin/site), so this only runs on Gerry's Mac.
-# `site deploy` guards (main, or a detached HEAD, must match origin/main), runs `mise run
-# check`, waits for Workers Builds, then runs `mise run verify`. It never pushes.
 # See Workshop's Tooling/deploy.md.
 [tasks.deploy]
 run = "site deploy gshaw-ca"
