@@ -28,3 +28,8 @@
   description: QR code generation. Free. No ads.
   link_url: https://qr.gshaw.ca
   icon_url: /qr/icon.png
+-
+  title: Headshot
+  description: An API that turns a photo into an ID card headshot, eyes level on plain grey. 100 free photos a month.
+  link_url: https://headshot.gshaw.ca
+  icon_url: /headshot/icon.svg
